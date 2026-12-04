@@ -1,0 +1,230 @@
+body {
+  background-color: white;
+}
+
+.dd {
+  color: gold;
+}
+.bn {
+  border-color: gold;
+  box-shadow: 2px 2px 2px 2px gainsboro;
+  text-shadow: 2px 2px gainsboro;
+  background-color: white;
+
+  cursor: pointer;
+}
+.bn:hover {
+  box-shadow: 2px 2px 2px 2px gainsboro;
+  text-shadow: 2px 2px gainsboro;
+  background-color: gold;
+  transition: 1.5s;
+}
+.v {
+  color: gold;
+}
+.dds {
+  border-color: gold;
+  border-radius: 20px;
+}
+.vsd {
+  border-color: gold;
+  border-radius: 20px;
+}
+.bnm {
+  background-color: gold;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.mm {
+  color: gold;
+}
+.jk {
+  color: black;
+  border-color: black;
+}
+.bbb {
+  cursor: pointer;
+}
+.container {
+  display: block;
+  border-radius: 40px;
+  border-color: goldenrod;
+  height: 400px;
+  width: 500px;
+}
+.container:hover {
+  transition: 2s;
+  background-color: gainsboro;
+  cursor: pointer;
+}
+.bbv {
+  width: 80%;
+  height: 200px;
+  background-color: lightblue;
+  border-radius: 30px;
+}
+.col {
+  margin-top: 20px;
+  font-weight: bold;
+}
+.ccc {
+  border-color: gold;
+  background-color: lightcyan;
+}
+.containerr {
+  width: 100%;
+  background-color: lightgray;
+  height: 500px;
+  border: none;
+  border-radius: 50px;
+  margin-top: 20px;
+}
+.bvvv {
+  border: none;
+  border-radius: 20px;
+  width: 300px;
+  height: 300px;
+}
+.cont2 {
+  width: 500px;
+  height: 200px;
+  background-color: lightblue;
+  border: none;
+  border-radius: 30px;
+  margin: 0 auto;
+  margin-top: 30px;
+}
+.mkl {
+  border: none;
+  border-radius: 10px;
+}
+.cct {
+  background-color: gray;
+  width: 100%;
+  height: 500px;
+  margin-top: 20px;
+}
+
+/* Navbar Styles */
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background-color: white;
+  box-shadow: 0 2px 10px gainsboro;
+  border-bottom: 2px solid gold;
+}
+
+.Navbar h2 {
+  color: goldenrod;
+  font-size: 25px;
+}
+
+.Navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.Navbar li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Navbar li:hover {
+  color: goldenrod;
+}
+
+.Navbar button {
+  padding: 10px 18px;
+  margin-left: 10px;
+  border: 1px solid gold;
+  border-radius: 20px;
+  background-color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Navbar button:hover {
+  background-color: gold;
+}
+
+/* Search Section */
+
+.search-section {
+  padding: 35px;
+  background-color: #fafafa;
+}
+
+.search-section h2 {
+  color: #252525;
+  margin-bottom: 20px;
+}
+
+.search-section input,
+.search-section select {
+  padding: 12px;
+  margin-right: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.search-section input:focus,
+.search-section select:focus {
+  outline: none;
+  border-color: goldenrod;
+}
+
+/* Jobs */
+
+.jobs-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.job-card {
+  background-color: white;
+  padding: 22px;
+  border: 1px solid #e5e5e5;
+  border-top: 3px solid gold;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px gainsboro;
+  transition: 0.3s;
+}
+
+.job-card:hover {
+  box-shadow: 0 5px 12px #ccc;
+}
+
+.job-card h3 {
+  color: #b28a15;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.job-card p {
+  color: #777;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.job-card button {
+  background-color: #f5d76e;
+  color: #222;
+  border: 1px solid #d6ad36;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.job-card button:hover {
+  background-color: gold;
+}
